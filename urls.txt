@@ -218,6 +218,7 @@ http://www.transneft.ru/
 http://www.transstroibank.ru
 http://www.transstroybank.ru
 http://www.tsbnk.ru
+http://www.uralredmet.ru
 http://www.vniia.ru/eng/index.php
 http://www.yulongpc.com/
 http://www.zavod-elecon.ru/
@@ -250,6 +251,7 @@ https://bochvar.ru/
 https://canopus.in.th/
 https://cargaurgente.com
 https://chinathaigroup.co.th
+https://cncplus.ru/
 https://cranecenter.ru/
 https://crvsp.ru/
 https://csdalzavod.ru
@@ -269,6 +271,7 @@ https://en.rnrc.ru
 https://en.umatex.com/company/
 https://eng.mil.ru/en/index.htm
 https://ens.mil.ru/science/SRI/information.htm?id=12027@morfOrgScience
+https://erstvak.com/
 https://ese.com.hk/ese/
 https://exmo.com/
 https://exoraltd.com/
@@ -280,6 +283,7 @@ https://forabank.ru
 https://forteza.ae/
 https://gelion.uz/
 https://gen.zfbuilding.co.il
+https://geocos.ru/
 https://glava-Inr.su/content/konstituciya
 https://glava.lnr.info
 https://glshpg.com
@@ -315,6 +319,7 @@ https://lhy.co.il/
 https://lk.yunarmy.ru/
 https://lm-sys.ru/
 https://mania.marketing/sr
+https://maunder.ru/
 https://mercantilemaritime.com/
 https://metal-stanki.ru/
 https://milindcom.ru
@@ -394,12 +399,14 @@ https://vk.com/luguard
 https://vk.com/luguardnews
 https://wb-bank.ru/
 https://web.archive.org/web/20191031092520/http://gsk-it.com/
+https://wise-tech.ru/
 https://wissolcomodities.com/
 https://www.558arp.by/eng/
 https://www.ace-chip.com
 https://www.aeroflot.ru/ru-en
 https://www.aljunaidgroup.com
 https://www.altair-holding.com
+https://www.amani-ai.com/
 https://www.aorti.ru
 https://www.autelrobotics.com/
 https://www.bbr.ru
@@ -431,6 +438,7 @@ https://www.integritytech.com.cn
 https://www.jdbbank.com.la
 https://www.kumz.ru/
 https://www.lanta.ru
+https://www.mct.tg/en/
 https://www.mellibank.com/
 https://www.metcomplect.ru/
 https://www.mpi-volna.ru/
@@ -449,6 +457,7 @@ https://www.pergam.ru/
 https://www.petroiran.com/en/
 https://www.pktmungmee.com
 https://www.pravfond.ru/
+https://www.pribor.ru/
 https://www.rostec.ru
 https://www.rshb.ru/
 https://www.rtkt.ru
